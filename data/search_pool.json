@@ -1,0 +1,23 @@
+{
+    "forest": {
+        "empty_message": "You rummage through the undergrowth, finding only dust and snapped twigs.",
+        "drops": [
+            {
+                "item": "[LEAF]",
+                "chance": 60,
+                "min_amount": 1,
+                "max_amount": 3
+            },
+            {
+                "item": "[PEBBLE]",
+                "chance": 30,
+                "min_amount": 1,
+                "max_amount": 2
+            }
+        ]
+    },
+    "cave": {
+        "empty_message": "You feel along the damp cavern walls in the dark, finding nothing useful for now.",
+        "drops": []
+    }
+}

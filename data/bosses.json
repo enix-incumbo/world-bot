@@ -1,0 +1,16 @@
+{
+    "[RAIDBOSS] The World Devourer": {
+        "hp_max": 2000,
+        "atk": 30,
+        "def": 3,
+        "description": "A cosmic abomination warping the fabric of reality around it. Normal strikes barely scratch its shell. Maximum coordination is required to bring it down.",
+        "attack_cooldown": 1800
+    },
+    "[RAIDBOSS] Corrupted Iron Sentinel": {
+        "hp_max": 1000,
+        "atk": 15,
+        "def": 5,
+        "description": "An ancient automaton reawakened by malignant code. Its plated frame deflects weak physical strikes.",
+        "attack_cooldown": 1800
+    }
+}

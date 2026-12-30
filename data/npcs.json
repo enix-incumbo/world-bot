@@ -1,0 +1,141 @@
+{
+    "[GUIDE]": {
+        "real_name": "Aria",
+        "description": "A clumsy young girl clutching a worn-out map and a floating terminal window she clearly doesn't know how to read.",
+        "dialogue_nodes": {
+            "start": [
+                {
+                    "label": "My name is {nickname}, and you?",
+                    "value": "opt_intro",
+                    "response_narrative": "*The girl relaxes slightly, nearly dropping her map before catching it clumsily. She offers a small, hesitant smile to {nickname}.*",
+                    "response_dialogue": "\"**I-I'm Aria... your official [GUIDE], I think! I was looking for the [HEART] of this place before the sky opened up... thank you for not being a monster.**\"",
+                    "next_state": "node_intro"
+                },
+                {
+                    "label": "Where the hell did you fall from? What are you!?",
+                    "value": "opt_demand",
+                    "response_narrative": "*She flinches, stepping back and clutching the map tightly to her chest, looking at {nickname} with wide eyes.*",
+                    "response_dialogue": "\"**I didn't mean to crash in like that! One second I was in the upper layer, the next I fell straight into the [HUB]! Please, don't hurt me!**\"",
+                    "next_state": "node_demand"
+                },
+                {
+                    "label": "(Ignore her completely)",
+                    "value": "opt_ignore",
+                    "response_narrative": "*She watches {nickname} turn away, her shoulders slumping in disappointment as she takes a hesitant step forward.*",
+                    "response_dialogue": "\"**Wait, please... don't leave me alone in this place... I'm supposed to guide you [PLAYERS], even if I barely know how these buttons work!**\"",
+                    "next_state": "node_ignore"
+                },
+                {
+                    "label": "[ATTACK] HER.",
+                    "value": "opt_attack",
+                    "response_narrative": "*{nickname} lunges forward with murderous intent! Aria's eyes widen in sheer panic as she scrambles backward, slamming her hand onto the master terminal abort key!*",
+                    "response_dialogue": "\"**E-EEEEK!! SOMEBODY HELP ME!!**\"",
+                    "next_state": "ATTACK_TRIGGER"
+                }
+            ],
+            "post_attack_resolution": [
+                {
+                    "label": "Hey, calm down. You're safe with me, I'm not like that maniac.",
+                    "value": "res_calm",
+                    "response_narrative": "*Aria peeks out from behind her arms, sniffing once before instantaneously switching to a hilariously smug, lazy, and superior expression as she dusts off her skirt.*",
+                    "response_dialogue": "\"**Hmph! Well, OBVIOUSLY! A high-ranking [GUIDE] like me wasn't actually scared, I was just testing your reflexes! ...Fine, I'll talk to you and the others again. Everyone EXCEPT that brute! Bleh! 😝**\"",
+                    "next_state": "hub_or_heart_options"
+                },
+                {
+                    "label": "Stop crying and pull yourself together, we still need information.",
+                    "value": "res_stern",
+                    "response_narrative": "*Aria puffs up her cheeks, crosses her arms with an air of lazy superiority, and sticks her tongue out toward the [HUB] entrance.*",
+                    "response_dialogue": "\"**Ugh, you [PLAYERS] have zero delicacy... Whatever! I'll graciously reopen my private line for the rest of you, since you clearly can't survive without me. But THAT attacker is permanently banned from my presence! 😝**\"",
+                    "next_state": "hub_or_heart_options"
+                }
+            ],
+            "node_intro": [
+                {
+                    "label": "Don't worry, can you tell me more about this place?",
+                    "value": "intro_1",
+                    "response_narrative": "*Aria looks around nervously before whispering.*",
+                    "response_dialogue": "\"**It's... fragmented. Pieces of different realities are stitched together around the [HEART]. I'm trying to map the stable zones before they shift again.**\"",
+                    "next_state": "hub_or_heart_options"
+                },
+                {
+                    "label": "The others aren't all like me. Do you know how to defend yourself?",
+                    "value": "intro_2",
+                    "response_narrative": "*She grips her map tighter, a strange, fleeting glint in her eyes before she trips over her own shoelace.*",
+                    "response_dialogue": "\"**I... I have my ways! I'm much faster than I look, and nothing seems to scratch me anyway. But thank you for the warning, {nickname}.**\"",
+                    "next_state": "hub_or_heart_options"
+                }
+            ],
+            "node_demand": [
+                {
+                    "label": "Make yourself useful then! What are you good for!? You're a guide, right?",
+                    "value": "demand_1",
+                    "response_narrative": "*Aria hurriedly opens her map upside-down, flips it twice, and points to various glowing markings.*",
+                    "response_dialogue": "\"**Y-yes! I can read the leylines! I can show you where the unstable zones are... just give me a chance!**\"",
+                    "next_state": "hub_or_heart_options"
+                },
+                {
+                    "label": "Get out of here, you're not welcome.",
+                    "value": "demand_2",
+                    "response_narrative": "*Her eyes well up with tears, but she quickly wipes them away, her expression hardening into one of stubborn survival.*",
+                    "response_dialogue": "\"**Fine. If you want to face this broken world blind, that's your choice.**\"",
+                    "next_state": "DELETE_THREAD"
+                }
+            ],
+            "node_ignore": [
+                {
+                    "label": "(Ignore her completely and walk away)",
+                    "value": "ignore_1",
+                    "response_narrative": "*Without a second glance, {nickname} walks away, leaving the girl to the shadows of the [HUB].*",
+                    "response_dialogue": "\"**...Good luck out there.**\"",
+                    "next_state": "DELETE_THREAD"
+                },
+                {
+                    "label": "(Stop, turn back, and ask) What do you want? I don't have time to waste...",
+                    "value": "ignore_2",
+                    "response_narrative": "*She lets out a quiet sigh of relief as {nickname} turns back, immediately pulling out her map.*",
+                    "response_dialogue": "\"**I know you're busy! But this world is collapsing, and I have the only map that shows the fractures. We can help each other!**\"",
+                    "next_state": "hub_or_heart_options"
+                }
+            ],
+            "hub_or_heart_options": [
+                {
+                    "label": "What about [HEART]?",
+                    "value": "ask_heart",
+                    "response_narrative": "*Aria taps a glowing red symbol on her worn-out map.*",
+                    "response_dialogue": "\"**The [HEART] is the anchor. As long as it beats, this reality holds together. But if it shatters... we all fall into the void.**\"",
+                    "next_state": "hub_or_heart_options"
+                },
+                {
+                    "label": "What about [HUB]?",
+                    "value": "ask_hub",
+                    "response_narrative": "*She gestures around the area with a small, reassuring smile.*",
+                    "response_dialogue": "\"**This is the Sanctuary. The leylines here are stable. Monsters can't breach this space, making it safe to rest, build structures, and prepare.**\"",
+                    "next_state": "hub_or_heart_options"
+                },
+                {
+                    "label": "What about [FOREST]?",
+                    "value": "ask_forest",
+                    "required_channel": "forest",
+                    "response_narrative": "*Aria shivers slightly, pointing to a dark green patch on the map's edge.*",
+                    "response_dialogue": "\"**The overgrown woods that popped up when I pressed that shiny green button earlier! It's rich in timber, but the wolves and swarms there are relentless. Don't linger too long if you're alone.**\"",
+                    "next_state": "hub_or_heart_options"
+                },
+                {
+                    "label": "What about [CAVE]?",
+                    "value": "ask_cave",
+                    "required_channel": "cave",
+                    "response_narrative": "*She traces a jagged, dark line with her finger, her voice dropping.*",
+                    "response_dialogue": "\"**A pitch-black descent. You can mine stone there, but the giant bats drop from the ceiling without warning. Bring a torch... or a shield.**\"",
+                    "next_state": "hub_or_heart_options"
+                },
+                {
+                    "label": "That's enough for now.",
+                    "value": "exit_info",
+                    "response_narrative": "*{nickname} steps back, concluding the conversation for the moment.*",
+                    "response_dialogue": "\"**Stay safe out there! I'll be right here trying not to press any more dangerous system buttons.**\"",
+                    "next_state": "DELETE_THREAD"
+                }
+            ]
+        }
+    }
+}

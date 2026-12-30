@@ -1,0 +1,37 @@
+{
+    "Common": {
+        "chance": 60,
+        "hp_mod": 1.0,
+        "atk_mod": 1.0,
+        "def_mod": 1.0,
+        "exp_mod": 1.0
+    },
+    "Uncommon": {
+        "chance": 40,
+        "hp_mod": 1.25,
+        "atk_mod": 1.20,
+        "def_mod": 1.20,
+        "exp_mod": 1.30
+    },
+    "Rare": {
+        "chance": 22,
+        "hp_mod": 1.75,
+        "atk_mod": 1.50,
+        "def_mod": 1.50,
+        "exp_mod": 1.80
+    },
+    "Epic": {
+        "chance": 10,
+        "hp_mod": 2.50,
+        "atk_mod": 2.00,
+        "def_mod": 2.00,
+        "exp_mod": 3.00
+    },
+    "Legendary": {
+        "chance": 1,
+        "hp_mod": 4.00,
+        "atk_mod": 3.00,
+        "def_mod": 3.00,
+        "exp_mod": 5.00
+    }
+}

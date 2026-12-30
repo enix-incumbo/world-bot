@@ -1,0 +1,223 @@
+{
+    "Wild Wolf": {
+        "description": "A ferocious Wild Wolf blocks your path!",
+        "hp_max": 20,
+        "atk": 3,
+        "def": 0,
+        "max_auto_attacks": 3,
+        "spawn_rate_seconds": 150,
+        "despawn_timer_seconds": 480,
+        "allowed_zones": ["forest"],
+        "dungeon_only": false,
+        "exp_drop": 1.5,
+        "essence_drop": 2,
+        "drops": [
+            {"item": "[WOLF_LEATHER]", "chance": 40, "min_amount": 1, "max_amount": 1},
+            {"item": "[WOLF_CLAW]", "chance": 20, "min_amount": 1, "max_amount": 1},
+            {"item": "[WOLF_EYE]", "chance": 5, "min_amount": 1, "max_amount": 1}
+        ]
+    },
+    "Giant Bee": {
+        "description": "A Giant Bee dives straight into your path!",
+        "hp_max": 10,
+        "atk": 5,
+        "def": 0,
+        "max_auto_attacks": 2,
+        "spawn_rate_seconds": 150,
+        "despawn_timer_seconds": 480,
+        "allowed_zones": ["forest"],
+        "dungeon_only": false,
+        "exp_drop": 2.0,
+        "essence_drop": 2,
+        "drops": [
+            {"item": "[BEE_WING]", "chance": 40, "min_amount": 1, "max_amount": 1},
+            {"item": "[BEE_STINGER]", "chance": 20, "min_amount": 1, "max_amount": 1},
+            {"item": "[BEE_EYE]", "chance": 5, "min_amount": 1, "max_amount": 1}
+        ]
+    },
+    "Armored Boar": {
+        "description": "A massive Armored Boar with tusks crusted in petrified bark charges headfirst!",
+        "hp_max": 45,
+        "atk": 6,
+        "def": 4,
+        "max_auto_attacks": 4,
+        "spawn_rate_seconds": 240,
+        "despawn_timer_seconds": 720,
+        "allowed_zones": ["forest"],
+        "dungeon_only": false,
+        "exp_drop": 4.5,
+        "essence_drop": 5,
+        "drops": [
+            {"item": "[BOAR_HIDE]", "chance": 50, "min_amount": 1, "max_amount": 2},
+            {"item": "[BOAR_TUSK]", "chance": 30, "min_amount": 1, "max_amount": 1},
+            {"item": "[WOOD]", "chance": 40, "min_amount": 1, "max_amount": 2}
+        ]
+    },
+    "Weaver Spider": {
+        "description": "A Weaver Spider descends silently from the ancient canopy, poised to ensnare its prey!",
+        "hp_max": 55,
+        "atk": 7,
+        "def": 2,
+        "max_auto_attacks": 5,
+        "spawn_rate_seconds": 260,
+        "despawn_timer_seconds": 720,
+        "allowed_zones": ["forest"],
+        "dungeon_only": false,
+        "exp_drop": 5.0,
+        "essence_drop": 6,
+        "drops": [
+            {"item": "[SPIDER_SILK]", "chance": 50, "min_amount": 1, "max_amount": 2},
+            {"item": "[VENOM_GLAND]", "chance": 25, "min_amount": 1, "max_amount": 1},
+            {"item": "[GREEN_HERB]", "chance": 35, "min_amount": 1, "max_amount": 1}
+        ]
+    },
+    "Ancient Root Bear": {
+        "description": "A colossal apex predator tangled in brambles and ancient moss patrols the forest! Not advised for the weak.",
+        "hp_max": 140,
+        "atk": 10,
+        "def": 6,
+        "max_auto_attacks": 6,
+        "spawn_rate_seconds": 900,
+        "despawn_timer_seconds": 1200,
+        "allowed_zones": ["forest"],
+        "dungeon_only": false,
+        "exp_drop": 14.0,
+        "essence_drop": 16,
+        "drops": [
+            {"item": "[ANCIENT_BEAR_PELT]", "chance": 65, "min_amount": 1, "max_amount": 2},
+            {"item": "[ANCIENT_BARK]", "chance": 60, "min_amount": 1, "max_amount": 2},
+            {"item": "[HEALTH_POTION]", "chance": 40, "min_amount": 1, "max_amount": 1}
+        ]
+    },
+    "Giant Bat": {
+        "description": "A huge nocturnal bat swoops down from above with razor-sharp fangs!",
+        "hp_max": 50,
+        "atk": 8,
+        "def": 0,
+        "max_auto_attacks": 4,
+        "spawn_rate_seconds": 300,
+        "despawn_timer_seconds": 1200,
+        "allowed_zones": ["cave"],
+        "dungeon_only": false,
+        "exp_drop": 4.0,
+        "essence_drop": 4,
+        "drops": [
+            {"item": "[BAT_LEATHER]", "chance": 40, "min_amount": 1, "max_amount": 1},
+            {"item": "[BAT_WING]", "chance": 20, "min_amount": 1, "max_amount": 1},
+            {"item": "[BAT_EYE]", "chance": 5, "min_amount": 1, "max_amount": 1}
+        ]
+    },
+    "Guard Wolf": {
+        "description": "A loyal pack wolf shielding the Alpha with its own body (+10 DEF to the Boss while alive)!",
+        "hp_max": 25,
+        "atk": 4,
+        "def": 0,
+        "max_auto_attacks": 4,
+        "allowed_zones": [],
+        "dungeon_only": true,
+        "assault_only": true,
+        "exp_drop": 2.0,
+        "essence_drop": 0,
+        "drops": [
+            {"item": "[WOLF_LEATHER]", "chance": 50, "min_amount": 1, "max_amount": 1},
+            {"item": "[WOLF_CLAW]", "chance": 30, "min_amount": 1, "max_amount": 1}
+        ]
+    },
+    "Nurse Bee": {
+        "description": "An elite worker bee secreting restorative royal jelly for the Queen (+4 HP/tick to the Boss while alive)!",
+        "hp_max": 18,
+        "atk": 5,
+        "def": 0,
+        "max_auto_attacks": 3,
+        "allowed_zones": [],
+        "dungeon_only": true,
+        "assault_only": true,
+        "exp_drop": 2.5,
+        "essence_drop": 0,
+        "drops": [
+            {"item": "[BEE_WING]", "chance": 50, "min_amount": 1, "max_amount": 1},
+            {"item": "[GREEN_HERB]", "chance": 35, "min_amount": 1, "max_amount": 1}
+        ]
+    },
+    "Bloodthirsty Bat": {
+        "description": "A winged thrall veiling the Nosferatu in a shroud of shadow (+12 DEF to the Boss while alive)!",
+        "hp_max": 35,
+        "atk": 7,
+        "def": 2,
+        "max_auto_attacks": 4,
+        "allowed_zones": [],
+        "dungeon_only": true,
+        "assault_only": true,
+        "exp_drop": 3.5,
+        "essence_drop": 0,
+        "drops": [
+            {"item": "[BAT_LEATHER]", "chance": 50, "min_amount": 1, "max_amount": 1},
+            {"item": "[BAT_WING]", "chance": 30, "min_amount": 1, "max_amount": 1}
+        ]
+    },
+    "Bark Sentinel": {
+        "description": "An ancient botanical construct animated by dungeon roots steps into your path!",
+        "hp_max": 45,
+        "atk": 7,
+        "def": 5,
+        "max_auto_attacks": 4,
+        "allowed_zones": [],
+        "dungeon_only": true,
+        "exp_drop": 5.0,
+        "essence_drop": 5,
+        "drops": [
+            {"item": "[ANCIENT_BARK]", "chance": 65, "min_amount": 1, "max_amount": 2},
+            {"item": "[WOOD]", "chance": 80, "min_amount": 1, "max_amount": 3},
+            {"item": "[GREEN_HERB]", "chance": 40, "min_amount": 1, "max_amount": 1}
+        ]
+    },
+    "Root Spider": {
+        "description": "A silent predator drops from the damp vaults tangled in webs and moss!",
+        "hp_max": 35,
+        "atk": 9,
+        "def": 2,
+        "max_auto_attacks": 3,
+        "allowed_zones": [],
+        "dungeon_only": true,
+        "exp_drop": 5.5,
+        "essence_drop": 6,
+        "drops": [
+            {"item": "[ANCIENT_BARK]", "chance": 50, "min_amount": 1, "max_amount": 2},
+            {"item": "[GREEN_HERB]", "chance": 60, "min_amount": 1, "max_amount": 2},
+            {"item": "[HEALTH_POTION]", "chance": 25, "min_amount": 1, "max_amount": 1}
+        ]
+    },
+    "Moss Wraith": {
+        "description": "An ethereal entity trapped inside the arboreal ruins condenses out of the fractured stones!",
+        "hp_max": 65,
+        "atk": 11,
+        "def": 4,
+        "max_auto_attacks": 4,
+        "allowed_zones": [],
+        "dungeon_only": true,
+        "exp_drop": 8.0,
+        "essence_drop": 10,
+        "drops": [
+            {"item": "[ANCIENT_BARK]", "chance": 75, "min_amount": 1, "max_amount": 2},
+            {"item": "[RAW_IRON]", "chance": 35, "min_amount": 1, "max_amount": 1},
+            {"item": "[RED_HERB]", "chance": 40, "min_amount": 1, "max_amount": 2}
+        ]
+    },
+    "[MINI-BOSS] Arboreal Heart Guardian": {
+        "description": "A colossus of petrified wood and pure Essence awakens at the heart of the buried sanctum! The roots tremble beneath its stride.",
+        "hp_max": 180,
+        "atk": 14,
+        "def": 8,
+        "max_auto_attacks": 6,
+        "allowed_zones": [],
+        "dungeon_only": true,
+        "exp_drop": 20.0,
+        "essence_drop": 25,
+        "drops": [
+            {"item": "[ROOT_CORE]", "chance": 100, "min_amount": 1, "max_amount": 1},
+            {"item": "[ANCIENT_BARK]", "chance": 100, "min_amount": 2, "max_amount": 4},
+            {"item": "[HEALTH_POTION]", "chance": 80, "min_amount": 1, "max_amount": 2},
+            {"item": "[ANCIENT_ROOT_BLADE]", "chance": 35, "min_amount": 1, "max_amount": 1}
+        ]
+    }
+}

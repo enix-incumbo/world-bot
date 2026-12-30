@@ -1,0 +1,30 @@
+{
+    "WARRIOR": {
+        "hp_max": 100,
+        "hp_per_level": 20,
+        "starting_weapon": "[WOODEN_SWORD]",
+        "description": "100 HP Max • UNLOCK [SLAY]",
+        "emoji": "<:warrior:1567454215867990016>"
+    },
+    "GUARDIAN": {
+        "hp_max": 160,
+        "hp_per_level": 40,
+        "starting_weapon": "[WOODEN_SHIELD]",
+        "description": "160 HP Max • UNLOCK [TAUNT]",
+        "emoji": "<:guardian:1567454206300786859>"
+    },
+    "WIZARD": {
+        "hp_max": 40,
+        "hp_per_level": 10,
+        "starting_weapon": "[RAW_WAND]",
+        "description": "40 HP Max • UNLOCK [BOLT]",
+        "emoji": "<:wizard:1567475114641981580>"
+    },
+    "HEALER": {
+        "hp_max": 105,
+        "hp_per_level": 15,
+        "starting_weapon": "[RAW_STAFF]",
+        "description": "105 HP Max • UNLOCK [HEAL]",
+        "emoji": "<:healer:1567454207605342228>"
+    }
+}

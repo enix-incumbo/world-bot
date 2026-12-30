@@ -1,0 +1,173 @@
+{
+    "[WOODEN_HELMET]": {
+        "description": "A rudimentary helmet carved from wood.",
+        "materials": {
+            "[WOOD]": 3
+        },
+        "result_amount": 1
+    },
+    "[WOODEN_CHESTPLATE]": {
+        "description": "A cuirass woven from bark and timber.",
+        "materials": {
+            "[WOOD]": 6
+        },
+        "result_amount": 1
+    },
+    "[WOODEN_GLOVES]": {
+        "description": "Gloves reinforced with wooden splints.",
+        "materials": {
+            "[WOOD]": 2
+        },
+        "result_amount": 1
+    },
+    "[WOODEN_LEGGINGS]": {
+        "description": "Wooden greaves designed to shield the legs.",
+        "materials": {
+            "[WOOD]": 4
+        },
+        "result_amount": 1
+    },
+    "[WOODEN_BOOTS]": {
+        "description": "Sturdy boots fitted with wooden soles.",
+        "materials": {
+            "[WOOD]": 2
+        },
+        "result_amount": 1
+    },
+    "[WOODEN_SWORD]": {
+        "description": "A lightweight sword hewn from hardwood.",
+        "materials": {
+            "[WOOD]": 2
+        },
+        "result_amount": 1
+    },
+    "[WOODEN_SHIELD]": {
+        "description": "Bind timber planks together into a solid defense.",
+        "materials": {
+            "[WOOD]": 2
+        },
+        "result_amount": 1
+    },
+    "[REINFORCED_WOODEN_HELMET]": {
+        "description": "Reinforce the wooden helmet with stone and pebbles.",
+        "materials": {
+            "[WOODEN_HELMET]": 1,
+            "[STONE]": 2,
+            "[PEBBLE]": 2
+        },
+        "result_amount": 1
+    },
+    "[REINFORCED_WOODEN_CHESTPLATE]": {
+        "description": "Reinforce the wooden cuirass with stone plates.",
+        "materials": {
+            "[WOODEN_CHESTPLATE]": 1,
+            "[STONE]": 4,
+            "[PEBBLE]": 2
+        },
+        "result_amount": 1
+    },
+    "[REINFORCED_WOODEN_GLOVES]": {
+        "description": "Reinforce the wooden gloves with stone and pebbles.",
+        "materials": {
+            "[WOODEN_GLOVES]": 1,
+            "[STONE]": 2,
+            "[PEBBLE]": 2
+        },
+        "result_amount": 1
+    },
+    "[REINFORCED_WOODEN_LEGGINGS]": {
+        "description": "Reinforce the wooden leggings with stone and pebbles.",
+        "materials": {
+            "[WOODEN_LEGGINGS]": 1,
+            "[STONE]": 3,
+            "[PEBBLE]": 2
+        },
+        "result_amount": 1
+    },
+    "[REINFORCED_WOODEN_BOOTS]": {
+        "description": "Reinforce the wooden boots with stone and pebbles.",
+        "materials": {
+            "[WOODEN_BOOTS]": 1,
+            "[STONE]": 2,
+            "[PEBBLE]": 2
+        },
+        "result_amount": 1
+    },
+    "[STONE_SWORD]": {
+        "description": "Shape stone and timber into a heavy blade.",
+        "materials": {
+            "[STONE]": 2,
+            "[WOOD]": 1
+        },
+        "result_amount": 1
+    },
+    "[REINFORCED_WOODEN_SHIELD]": {
+        "description": "Reinforce the wooden shield with carved stone slabs.",
+        "materials": {
+            "[WOODEN_SHIELD]": 1,
+            "[STONE]": 2,
+            "[PEBBLE]": 2
+        },
+        "result_amount": 1
+    },
+    "[WAND]": {
+        "description": "Infuse raw Essence into the splintered wand.",
+        "materials": {
+            "[RAW_WAND]": 1,
+            "[ESSENCE]": 20
+        },
+        "result_amount": 1
+    },
+    "[STAFF]": {
+        "description": "Infuse raw Essence into the worn staff.",
+        "materials": {
+            "[RAW_STAFF]": 1,
+            "[ESSENCE]": 20
+        },
+        "result_amount": 1
+    },
+    "[GREEN_HERB]": {
+        "description": "Bundle fresh leaves to distill a healing herb.",
+        "materials": {
+            "[LEAF]": 3
+        },
+        "result_amount": 1
+    },
+    "[RED_HERB]": {
+        "description": "Extract crimson pigments from bundled leaves.",
+        "materials": {
+            "[LEAF]": 3
+        },
+        "result_amount": 1
+    },
+    "[YELLOW_HERB]": {
+        "description": "Dry fresh leaves into an amber herb.",
+        "materials": {
+            "[LEAF]": 3
+        },
+        "result_amount": 1
+    },
+    "[STONE]": {
+        "description": "Compact loose pebbles into a solid block of stone.",
+        "materials": {
+            "[PEBBLE]": 4
+        },
+        "result_amount": 1
+    },
+    "[HEALTH_POTION]": {
+        "description": "Distill green herbs into a restorative healing potion.",
+        "materials": {
+            "[GREEN_HERB]": 2
+        },
+        "result_amount": 1
+    },
+    "[ALPHA_FANG_BLADE]": {
+        "description": "Forge a predatory blade combining the Alpha Wolf Fang with claws and stone.",
+        "materials": {
+            "[ALPHA_WOLF_FANG]": 1,
+            "[WOLF_CLAW]": 2,
+            "[STONE_SWORD]": 1
+        },
+        "result_amount": 1
+    }
+}

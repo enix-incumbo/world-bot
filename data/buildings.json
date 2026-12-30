@@ -1,0 +1,22 @@
+{
+    "[QUEST_BOARD]": {
+        "description": "A wooden commission board where public contracts and bounties are posted. Once completed, unlocks the global /quest command.",
+        "material_required": "[WOOD]",
+        "amount_required": 2
+    },
+    "[CRAFTING_STATION]": {
+        "description": "A workstation for processing your [MATERIAL] items via the global /craft command.",
+        "material_required": "[WOOD]",
+        "amount_required": 2
+    },
+    "[GAMBLING_STATION]": {
+        "description": "A shady, opulent station to wager your [ESSENCE] with /coin_flip or summon new Pets through the Gacha (/pet_gacha).",
+        "material_required": "[ESSENCE]",
+        "amount_required": 50
+    },
+    "[STORAGE]": {
+        "description": "A reinforced personal vault for stashing spare equipment and materials via /storage inside the [HUB].",
+        "material_required": "[WOOD]",
+        "amount_required": 10
+    }
+}

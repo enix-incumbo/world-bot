@@ -1,0 +1,54 @@
+{
+    "[SWORD_ORBIT]": {
+        "name": "Floating Shards",
+        "emoji": "🗡️",
+        "description": "Ethereal blades orbit the Pet, dealing bonus contact damage (+6 ATK and +1 Target per stack).",
+        "effect_type": "orbit_damage",
+        "bonus_flat_atk": 6,
+        "bonus_targets": 1
+    },
+    "[THUNDER_HASTE]": {
+        "name": "Overclocked Frequency",
+        "emoji": "⚡",
+        "description": "Reduces attack ticker interval by 15% (multiplicative per stack).",
+        "effect_type": "ticker_reduction",
+        "ticker_multiplier": 0.85
+    },
+    "[CRYSTAL_HEART]": {
+        "name": "Vital Core",
+        "emoji": "💖",
+        "description": "+35 Max HP and instantly recovers 30% of current HP.",
+        "effect_type": "vitality_boost",
+        "bonus_max_hp": 35,
+        "instant_heal_pct": 0.30
+    },
+    "[VITAL_REGEN]": {
+        "name": "Vital Regeneration",
+        "emoji": "🌿",
+        "description": "Regenerates 1.8% of the Pet's Max HP every combat tick (+1.8% Max HP/tick per stack).",
+        "effect_type": "vital_regen",
+        "regen_max_hp_pct": 0.018
+    },
+    "[VOID_MAGNET]": {
+        "name": "Soul Resonator",
+        "emoji": "🧲",
+        "description": "Boosts gem attraction radius (+50% EXP and +25% Soul Dust per stack).",
+        "effect_type": "exp_magnet",
+        "exp_multiplier_bonus": 0.50,
+        "soul_dust_multiplier_bonus": 0.25
+    },
+    "[BURNING_DEATH]": {
+        "name": "Residual Detonation",
+        "emoji": "💥",
+        "description": "Defeated enemies unleash a radial blast (+25% area damage against swarms per stack).",
+        "effect_type": "death_explosion",
+        "aoe_damage_multiplier_bonus": 0.25
+    },
+    "[STONE_PLATING]": {
+        "name": "Shale Plating",
+        "emoji": "🛡️",
+        "description": "Reduces damage taken from swarms by 12% (diminishing returns up to 45% max).",
+        "effect_type": "pct_damage_reduction",
+        "pct_damage_reduction": 0.12
+    }
+}

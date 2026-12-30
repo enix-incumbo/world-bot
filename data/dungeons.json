@@ -1,0 +1,181 @@
+{
+    "forest": {
+        "dungeon_name": "Ancient Arboreal Ruins",
+        "description": "A sunken temple complex swallowed by millennia-old forest roots. Danger lurks in the gloom.",
+        "floors": {
+            "1": {
+                "ENTRANCE": {
+                    "room_name": "Forgotten Entrance",
+                    "description": "The air hangs heavy with the scent of damp moss. Faint shafts of light from above illuminate two root-choked stone passages. No immediate threat stirs, yet instinct tells you to keep your weapons drawn.",
+                    "room_type": "safe",
+                    "choices": [
+                        {
+                            "label": "Press into the narrow crawlway",
+                            "emoji": "🪨",
+                            "next_room": "ROOM_NARROW_PATH"
+                        },
+                        {
+                            "label": "Follow the sound of running water",
+                            "emoji": "💧",
+                            "next_room": "ROOM_UNDERGROUND_SPRING"
+                        }
+                    ]
+                },
+                "ROOM_NARROW_PATH": {
+                    "room_name": "Tangled Root Passage",
+                    "description": "The walls close in until you can barely breathe. Suddenly, a mass of bark and vines peels off the stone and rises into a humanoid shape!",
+                    "room_type": "combat",
+                    "enemy": "Bark Sentinel",
+                    "choices": [
+                        {
+                            "label": "Inspect the hidden niche among the roots",
+                            "emoji": "🗝️",
+                            "next_room": "ROOM_ROOT_VAULT"
+                        },
+                        {
+                            "label": "Advance toward the Hall of Silent Moss",
+                            "emoji": "🏛️",
+                            "next_room": "ROOM_MOSS_HALL"
+                        }
+                    ]
+                },
+                "ROOM_UNDERGROUND_SPRING": {
+                    "room_name": "Underground Spring",
+                    "description": "A crystal-clear stream winds through the flooded stonework. From the ceiling draped in thick white webs, a silent predator descends!",
+                    "room_type": "combat",
+                    "enemy": "Root Spider",
+                    "choices": [
+                        {
+                            "label": "Explore the submerged altar",
+                            "emoji": "⛲",
+                            "next_room": "ROOM_SUNKEN_SHRINE"
+                        },
+                        {
+                            "label": "Climb the steps toward the Hall of Silent Moss",
+                            "emoji": "🏛️",
+                            "next_room": "ROOM_MOSS_HALL"
+                        }
+                    ]
+                },
+                "ROOM_ROOT_VAULT": {
+                    "room_name": "Arboreal Reliquary Vault",
+                    "description": "Behind a shattered curtain of roots you uncover a small sealed chamber. At its center rests a reinforced wooden chest left undisturbed for centuries.",
+                    "room_type": "chest",
+                    "chest_loot": {
+                        "essence_min": 8,
+                        "essence_max": 18,
+                        "drops": [
+                            {"item": "[HEALTH_POTION]", "chance": 75, "min_amount": 1, "max_amount": 1},
+                            {"item": "[ANCIENT_BARK]", "chance": 80, "min_amount": 1, "max_amount": 2},
+                            {"item": "[GREEN_HERB]", "chance": 60, "min_amount": 1, "max_amount": 2}
+                        ]
+                    },
+                    "choices": [
+                        {
+                            "label": "Proceed to the Hall of Silent Moss",
+                            "emoji": "🏛️",
+                            "next_room": "ROOM_MOSS_HALL"
+                        }
+                    ]
+                },
+                "ROOM_SUNKEN_SHRINE": {
+                    "room_name": "Sunken Spring Shrine",
+                    "description": "Wading through the shallow water, you discover an ancient stone coffer resting on a pedestal covered in luminescent lichen.",
+                    "room_type": "chest",
+                    "chest_loot": {
+                        "essence_min": 10,
+                        "essence_max": 20,
+                        "drops": [
+                            {"item": "[BREAD]", "chance": 85, "min_amount": 1, "max_amount": 2},
+                            {"item": "[HEALTH_POTION]", "chance": 65, "min_amount": 1, "max_amount": 1},
+                            {"item": "[RAW_IRON]", "chance": 40, "min_amount": 1, "max_amount": 1}
+                        ]
+                    },
+                    "choices": [
+                        {
+                            "label": "Proceed to the Hall of Silent Moss",
+                            "emoji": "🏛️",
+                            "next_room": "ROOM_MOSS_HALL"
+                        }
+                    ]
+                },
+                "ROOM_MOSS_HALL": {
+                    "room_name": "Hall of Silent Moss",
+                    "description": "Both routes converge in a vast atrium upheld by fractured pillars. The temperature plummets as a spectral figure condenses out of the green mist!",
+                    "room_type": "combat",
+                    "enemy": "Moss Wraith",
+                    "choices": [
+                        {
+                            "label": "Advance toward the Sanctum Antechamber",
+                            "emoji": "🕯️",
+                            "next_room": "ROOM_SANCTUM_ANTECHAMBER"
+                        }
+                    ]
+                },
+                "ROOM_SANCTUM_ANTECHAMBER": {
+                    "room_name": "Sanctum Antechamber",
+                    "description": "A circular chamber warded by ancient carvings. Beyond the colossal gate of braided roots, you feel the heavy pulse of a towering creature. This is your last chance to use consumables (`/use`) or healing (`/heal`) before the decisive battle.",
+                    "room_type": "safe",
+                    "choices": [
+                        {
+                            "label": "Cross the Arboreal Heart Gate [MINI-BOSS]",
+                            "emoji": "💀",
+                            "next_room": "ROOM_BOSS_HEART"
+                        },
+                        {
+                            "label": "Retreat through the secondary exit passage",
+                            "emoji": "🚪",
+                            "next_room": "ROOM_EXIT"
+                        }
+                    ]
+                },
+                "ROOM_BOSS_HEART": {
+                    "room_name": "Arboreal Heart Sanctum",
+                    "description": "Beneath the underground dome, the mother roots of the forest converge into a towering colossus. Its eyes ignite with crimson light: the Guardian has awakened!",
+                    "room_type": "mini-boss",
+                    "enemy": "[MINI-BOSS] Arboreal Heart Guardian",
+                    "choices": [
+                        {
+                            "label": "Enter the Ancient Ruins Treasury",
+                            "emoji": "👑",
+                            "next_room": "ROOM_ANCIENT_TREASURY"
+                        }
+                    ]
+                },
+                "ROOM_ANCIENT_TREASURY": {
+                    "room_name": "Ancient Ruins Treasury",
+                    "description": "With the Guardian fallen, the roots sealing the central vault retract, unveiling the sacred chest of the Ancient Arboreal Ruins!",
+                    "room_type": "chest",
+                    "chest_loot": {
+                        "essence_min": 30,
+                        "essence_max": 60,
+                        "drops": [
+                            {"item": "[HEALTH_POTION]", "chance": 100, "min_amount": 1, "max_amount": 2},
+                            {"item": "[ANCIENT_BARK]", "chance": 100, "min_amount": 2, "max_amount": 3},
+                            {"item": "[RAW_IRON]", "chance": 75, "min_amount": 1, "max_amount": 2},
+                            {"item": "[ANCIENT_ROOT_BLADE]", "chance": 25, "min_amount": 1, "max_amount": 1},
+                            {"item": "[IRON_SWORD]", "chance": 35, "min_amount": 1, "max_amount": 1}
+                        ]
+                    },
+                    "choices": [
+                        {
+                            "label": "Ascend the stairway to the surface",
+                            "emoji": "🌅",
+                            "next_room": "ROOM_EXIT"
+                        }
+                    ]
+                },
+                "ROOM_EXIT": {
+                    "room_name": "Stairway to the Surface",
+                    "description": "A shaft of daylight filters down through a crack in the stone overhead. You have survived the perils of the Ancient Arboreal Ruins and return to the surface with your spoils!",
+                    "room_type": "exit",
+                    "clear_reward": {
+                        "exp": 15.0,
+                        "essence": 25
+                    },
+                    "choices": []
+                }
+            }
+        }
+    }
+}

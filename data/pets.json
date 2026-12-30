@@ -1,0 +1,233 @@
+{
+    "PET_EMBER_HOUND": {
+        "name": "Ember Hound",
+        "emoji": "🔥",
+        "element": "Fire",
+        "tier": "[TIER-SUPER]",
+        "is_starter": true,
+        "archetype": "Offensive / Single Target",
+        "weapon_name": "Searing Bite",
+        "weapon_desc": "Rapid flame strike focused on the closest hostile.",
+        "targets_per_hit": 1,
+        "aoe_multiplier": 1.0,
+        "base_stats": {
+            "hp": 120,
+            "atk": 14,
+            "def": 2,
+            "ticker": 2.5
+        },
+        "combat_verbs": [
+            "incinerates",
+            "mauls with blazing jaws",
+            "chars with a Searing Bite"
+        ]
+    },
+    "PET_TIDE_TURTLE": {
+        "name": "Tide Turtle",
+        "emoji": "💧",
+        "element": "Water",
+        "tier": "[TIER-SUPER]",
+        "is_starter": true,
+        "archetype": "Defensive / Area Wave",
+        "weapon_name": "Tidal Shell",
+        "weapon_desc": "Slow radial shockwave pushing back and damaging all nearby enemies.",
+        "targets_per_hit": 4,
+        "aoe_multiplier": 0.85,
+        "base_stats": {
+            "hp": 180,
+            "atk": 9,
+            "def": 8,
+            "ticker": 4.0
+        },
+        "combat_verbs": [
+            "sweeps away with a shockwave",
+            "crashes through with Tidal Shell",
+            "crushes beneath the tide"
+        ]
+    },
+    "PET_TERRA_GOLEM": {
+        "name": "Terra Golem",
+        "emoji": "🪨",
+        "element": "Earth",
+        "tier": "[TIER-SUPER]",
+        "is_starter": true,
+        "archetype": "Tank / Contact Aura",
+        "weapon_name": "Telluric Stomp",
+        "weapon_desc": "Continuous seismic aura around the Pet dealing heavy contact damage.",
+        "targets_per_hit": 3,
+        "aoe_multiplier": 0.9,
+        "base_stats": {
+            "hp": 220,
+            "atk": 11,
+            "def": 12,
+            "ticker": 3.5
+        },
+        "combat_verbs": [
+            "shatters with Telluric Stomp",
+            "pulverizes in a seismic aura",
+            "buries beneath falling rock"
+        ]
+    },
+    "PET_GALE_SPRITE": {
+        "name": "Lightning Hawk",
+        "emoji": "⚡",
+        "element": "Lightning",
+        "tier": "[TIER-SUPER]",
+        "is_starter": true,
+        "archetype": "Agile / Chain Burst",
+        "weapon_name": "Voltaic Arc",
+        "weapon_desc": "Chained electric discharge striking 3 simultaneous targets.",
+        "targets_per_hit": 3,
+        "aoe_multiplier": 0.8,
+        "base_stats": {
+            "hp": 95,
+            "atk": 16,
+            "def": 1,
+            "ticker": 2.0
+        },
+        "combat_verbs": [
+            "electrocutes with Voltaic Arc",
+            "zaps in a lightning chain",
+            "pierces with a thunderbolt"
+        ]
+    },
+    "PET_MOSS_STALKER": {
+        "name": "Moss Stalker",
+        "emoji": "🌿",
+        "element": "Nature",
+        "tier": "[TIER-SUPER]",
+        "is_starter": false,
+        "archetype": "Striker / Rapid Rend",
+        "weapon_name": "Bramble Claws",
+        "weapon_desc": "Swift slashes tearing into up to 2 nearby targets.",
+        "targets_per_hit": 2,
+        "aoe_multiplier": 0.9,
+        "base_stats": {
+            "hp": 115,
+            "atk": 13,
+            "def": 4,
+            "ticker": 2.3
+        },
+        "combat_verbs": [
+            "rends with Bramble Claws",
+            "slashes from the shadows",
+            "ensnares in lethal thorns"
+        ]
+    },
+    "PET_FROST_SERPENT": {
+        "name": "Frost Serpent",
+        "emoji": "❄️",
+        "element": "Water",
+        "tier": "[TIER-MEGA]",
+        "is_starter": false,
+        "archetype": "Control / Glacial Cone",
+        "weapon_name": "Cryo-Crystal Breath",
+        "weapon_desc": "Exhales a freezing cone that crystallizes and shatters enemy clusters.",
+        "targets_per_hit": 3,
+        "aoe_multiplier": 0.95,
+        "base_stats": {
+            "hp": 155,
+            "atk": 17,
+            "def": 7,
+            "ticker": 2.6
+        },
+        "combat_verbs": [
+            "freezes solid with Cryo-Crystal Breath",
+            "crystallizes and shatters",
+            "flash-freezes"
+        ]
+    },
+    "PET_MAGMA_DRAKE": {
+        "name": "Magma Drake",
+        "emoji": "🌋",
+        "element": "Fire",
+        "tier": "[TIER-MEGA]",
+        "is_starter": false,
+        "archetype": "Artillery / Bombardment",
+        "weapon_name": "Molten Orb",
+        "weapon_desc": "Hurls unstable spheres of magma that detonate on impact.",
+        "targets_per_hit": 3,
+        "aoe_multiplier": 1.0,
+        "base_stats": {
+            "hp": 170,
+            "atk": 19,
+            "def": 9,
+            "ticker": 2.8
+        },
+        "combat_verbs": [
+            "bombards with a Molten Orb",
+            "melts in boiling magma",
+            "engulfs in a fiery blast"
+        ]
+    },
+    "PET_STORM_KIRIN": {
+        "name": "Storm Kirin",
+        "emoji": "🌩️",
+        "element": "Lightning",
+        "tier": "[TIER-GIGA]",
+        "is_starter": false,
+        "archetype": "Area Dominator / Tempest",
+        "weapon_name": "Thunder Judgment",
+        "weapon_desc": "Calls down primordial lightning pillars striking 4 enemies for high DPS.",
+        "targets_per_hit": 4,
+        "aoe_multiplier": 1.05,
+        "base_stats": {
+            "hp": 195,
+            "atk": 24,
+            "def": 10,
+            "ticker": 2.1
+        },
+        "combat_verbs": [
+            "annihilates with Thunder Judgment",
+            "disintegrates in a magnetic storm",
+            "calls down celestial lightning upon"
+        ]
+    },
+    "PET_ABYSSAL_BEHEMOTH": {
+        "name": "Blackroot Behemoth",
+        "emoji": "🌑",
+        "element": "Earth",
+        "tier": "[TIER-GIGA]",
+        "is_starter": false,
+        "archetype": "Primordial Colossus / Total Quake",
+        "weapon_name": "Tectonic Fracture",
+        "weapon_desc": "Splits the earth to unleash a devastating seismic wave across 5 targets.",
+        "targets_per_hit": 5,
+        "aoe_multiplier": 1.0,
+        "base_stats": {
+            "hp": 290,
+            "atk": 21,
+            "def": 18,
+            "ticker": 2.9
+        },
+        "combat_verbs": [
+            "swallows in a Tectonic Fracture",
+            "crushes under abyssal gravity",
+            "flattens"
+        ]
+    },
+    "PET_ASTRAL_SERAPH": {
+        "name": "Astral Void Seraph",
+        "emoji": "✨",
+        "element": "Astral",
+        "tier": "[TIER-ULTRA]",
+        "is_starter": false,
+        "archetype": "Legendary Entity / Singularity",
+        "weapon_name": "Event Horizon",
+        "weapon_desc": "Manifests a cosmic singularity that implodes across 5 enemies and restores 3% Max HP on every attack.",
+        "targets_per_hit": 5,
+        "aoe_multiplier": 1.15,
+        "passive_lifesteal_max_hp_pct": 0.03,
+        "base_stats": {
+            "hp": 260,
+            "atk": 30,
+            "def": 15,
+            "ticker": 1.8
+        },
+        "combat_verbs": [
+            "erases inside the Event Horizon",
+            "collapses into a singularity",
+            "purifies with astral light"
+        ]
+    }
+}

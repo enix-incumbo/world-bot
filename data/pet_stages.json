@@ -1,0 +1,141 @@
+{
+    "STAGE_1": {
+        "stage_number": 1,
+        "name": "[Shadow Glade]",
+        "emoji": "🌲",
+        "description": "The outer forest belt corrupted by swarms of silent shades and essence parasites.",
+        "unlocked_by_default": true,
+        "duration_sec": 600,
+        "base_exp_per_kill": 8.0,
+        "soul_dust_per_kill_chance": 0.35,
+        "waves": [
+            {"min_sec": 0,   "max_sec": 120, "mob_name": "Silent Shades",      "mob_hp": 22, "mob_atk": 5,  "mob_def": 0, "swarm_size": 2},
+            {"min_sec": 120, "max_sec": 240, "mob_name": "Bramble Larvae",     "mob_hp": 32, "mob_atk": 7,  "mob_def": 2, "swarm_size": 3},
+            {"min_sec": 240, "max_sec": 360, "mob_name": "Ash Hounds",         "mob_hp": 45, "mob_atk": 9,  "mob_def": 3, "swarm_size": 3},
+            {"min_sec": 360, "max_sec": 480, "mob_name": "Bark Specters",      "mob_hp": 60, "mob_atk": 12, "mob_def": 5, "swarm_size": 4},
+            {"min_sec": 480, "max_sec": 600, "mob_name": "Creeping Chasms",    "mob_hp": 80, "mob_atk": 15, "mob_def": 6, "swarm_size": 4}
+        ],
+        "boss": {
+            "name": "[STAGE-BOSS] Herald of the Glade",
+            "emoji": "👹",
+            "hp": 420,
+            "atk": 18,
+            "def": 8,
+            "escalation_interval_sec": 10,
+            "escalation_atk_bonus_pct": 0.25,
+            "soul_dust_reward": 60
+        },
+        "purification": {
+            "required_clears": 10,
+            "unlocks_stage": "STAGE_2",
+            "bonuses": {
+                "gather_cooldown_reduction_sec": 600,
+                "search_cooldown_reduction_sec": 0,
+                "explore_cooldown_reduction_sec": 0,
+                "essence_drop_multiplier_bonus": 0.15,
+                "exp_drop_multiplier_bonus": 0.0,
+                "search_chance_flat_bonus": 10,
+                "gather_extra_amount_chance": 0
+            },
+            "reward_descriptions": [
+                "⏳ /gather cooldown reduced by 10 minutes for the ENTIRE server.",
+                "💎 Essence drop rate from all enemies increased by +15%.",
+                "🌲 /search discovery chance increased by +10%.",
+                "🔓 Immediately unlocks STAGE 2: [Root Depths]."
+            ]
+        }
+    },
+    "STAGE_2": {
+        "stage_number": 2,
+        "name": "[Root Depths]",
+        "emoji": "🕸️",
+        "description": "A subterranean tangle of fossilized roots where void creatures grow heavier armor and fiercer aggression.",
+        "unlocked_by_default": false,
+        "duration_sec": 600,
+        "base_exp_per_kill": 10.0,
+        "soul_dust_per_kill_chance": 0.45,
+        "waves": [
+            {"min_sec": 0,   "max_sec": 120, "mob_name": "Quartz Mites",       "mob_hp": 45,  "mob_atk": 10, "mob_def": 4,  "swarm_size": 3},
+            {"min_sec": 120, "max_sec": 240, "mob_name": "Fossil Centipedes",  "mob_hp": 65,  "mob_atk": 13, "mob_def": 6,  "swarm_size": 3},
+            {"min_sec": 240, "max_sec": 360, "mob_name": "Shale Golems",       "mob_hp": 90,  "mob_atk": 16, "mob_def": 9,  "swarm_size": 4},
+            {"min_sec": 360, "max_sec": 480, "mob_name": "Blind Stalkers",     "mob_hp": 115, "mob_atk": 20, "mob_def": 10, "swarm_size": 4},
+            {"min_sec": 480, "max_sec": 600, "mob_name": "Root Aberrations",   "mob_hp": 145, "mob_atk": 24, "mob_def": 12, "swarm_size": 5}
+        ],
+        "boss": {
+            "name": "[STAGE-BOSS] Sovereign of Blind Roots",
+            "emoji": "🕷️",
+            "hp": 780,
+            "atk": 28,
+            "def": 14,
+            "escalation_interval_sec": 10,
+            "escalation_atk_bonus_pct": 0.25,
+            "soul_dust_reward": 110
+        },
+        "purification": {
+            "required_clears": 15,
+            "unlocks_stage": "STAGE_3",
+            "bonuses": {
+                "gather_cooldown_reduction_sec": 300,
+                "search_cooldown_reduction_sec": 300,
+                "explore_cooldown_reduction_sec": 600,
+                "essence_drop_multiplier_bonus": 0.15,
+                "exp_drop_multiplier_bonus": 0.15,
+                "search_chance_flat_bonus": 10,
+                "gather_extra_amount_chance": 25
+            },
+            "reward_descriptions": [
+                "⏳ /search cooldown reduced by 5 minutes and /gather by an additional 5 minutes.",
+                "🧭 /explore cooldown reduced by 10 minutes for the ENTIRE server.",
+                "✨ EXP and Essence gained from enemies increased by an additional +15%.",
+                "🪓 +25% chance to harvest double resources with /gather.",
+                "🔓 Immediately unlocks STAGE 3: [Abyssal Core]."
+            ]
+        }
+    },
+    "STAGE_3": {
+        "stage_number": 3,
+        "name": "[Abyssal Core]",
+        "emoji": "🕳️",
+        "description": "The epicenter of the dimensional distortion. Only Pets forged with Soul Dust can endure here.",
+        "unlocked_by_default": false,
+        "duration_sec": 600,
+        "base_exp_per_kill": 13.0,
+        "soul_dust_per_kill_chance": 0.60,
+        "waves": [
+            {"min_sec": 0,   "max_sec": 120, "mob_name": "Void Shards",        "mob_hp": 85,  "mob_atk": 16, "mob_def": 8,  "swarm_size": 3},
+            {"min_sec": 120, "max_sec": 240, "mob_name": "Dissonant Echoes",   "mob_hp": 120, "mob_atk": 21, "mob_def": 10, "swarm_size": 4},
+            {"min_sec": 240, "max_sec": 360, "mob_name": "Null Knights",       "mob_hp": 160, "mob_atk": 26, "mob_def": 14, "swarm_size": 4},
+            {"min_sec": 360, "max_sec": 480, "mob_name": "Shattered Seraphs",  "mob_hp": 210, "mob_atk": 32, "mob_def": 16, "swarm_size": 5},
+            {"min_sec": 480, "max_sec": 600, "mob_name": "Eclipse Heralds",    "mob_hp": 260, "mob_atk": 38, "mob_def": 18, "swarm_size": 5}
+        ],
+        "boss": {
+            "name": "[STAGE-BOSS] Architect of the Void",
+            "emoji": "👁️",
+            "hp": 1350,
+            "atk": 42,
+            "def": 20,
+            "escalation_interval_sec": 10,
+            "escalation_atk_bonus_pct": 0.25,
+            "soul_dust_reward": 200
+        },
+        "purification": {
+            "required_clears": 20,
+            "unlocks_stage": null,
+            "bonuses": {
+                "gather_cooldown_reduction_sec": 300,
+                "search_cooldown_reduction_sec": 300,
+                "explore_cooldown_reduction_sec": 600,
+                "essence_drop_multiplier_bonus": 0.20,
+                "exp_drop_multiplier_bonus": 0.20,
+                "search_chance_flat_bonus": 15,
+                "gather_extra_amount_chance": 25
+            },
+            "reward_descriptions": [
+                "⏳ Further cooldown reductions: -5m /gather, -5m /search, -10m /explore.",
+                "💎 Extra +20% Essence and +20% EXP from all enemies.",
+                "🔍 +15% discovery chance in /search and +25% double yield in /gather.",
+                "👑 Maximum World Purification milestone achieved!"
+            ]
+        }
+    }
+}

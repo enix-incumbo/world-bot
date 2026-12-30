@@ -1,0 +1,105 @@
+{
+    "forest": {
+        "expedition_name": "Grand Expedition: Beyond the Deep Forest",
+        "unlocks_zone": "cave",
+        "intro_narrative": "🌲 **THE GRAND EXPEDITION HAS BEGUN.**\nThe known borders of `forest` have been breached. For the next several hours, the entire region shifts: anyone who falls here risks never rising again. Stand together in your `[PARTY]` or grit your teeth `[SOLO]` — if at least one of you reaches the end alive, we will cross the threshold into a new zone.",
+        "stages": [
+            {
+                "stage_number": 1,
+                "type": "assault",
+                "title": "STAGE 1 // The Pack Ambush",
+                "description": "Barely past the safe perimeter, dozens of yellow eyes gleam in the undergrowth. A coordinated pack of predators surrounds you! Bring them down before the next stage or everyone left exposed will suffer their onslaught.",
+                "enemy": "Wild Wolf",
+                "base_hp_per_player": 25,
+                "atk": 8,
+                "def": 2,
+                "penalty_damage": 25
+            },
+            {
+                "stage_number": 2,
+                "type": "disaster",
+                "title": "STAGE 2 // Corrosive Spore Fog",
+                "description": "The wind shifts, unleashing a dense cloud of violet spores from giant fungi. Every `[PARTY]` and `[SOLO]` explorer must decide how to brave the cloud before the stage concludes!",
+                "unanswered_damage": 35,
+                "choices": [
+                    {
+                        "id": "burn_herbs",
+                        "label": "Burn foliage to filter the air (Consumes 1x [LEAF] if owned)",
+                        "emoji": "🌿",
+                        "consume_item": "[LEAF]",
+                        "damage_if_item": 5,
+                        "damage_no_item": 20,
+                        "result_text": "You fashion an improvised leaf filter to push through the toxic fog!"
+                    },
+                    {
+                        "id": "sprint_through",
+                        "label": "Sprint flat-out through the cloud",
+                        "emoji": "💨",
+                        "damage_min": 12,
+                        "damage_max": 24,
+                        "result_text": "You dash headlong out of the contaminated zone, inhaling only part of the toxins!"
+                    }
+                ]
+            },
+            {
+                "stage_number": 3,
+                "type": "assault",
+                "title": "STAGE 3 // Nest of Black Roots",
+                "description": "The ground gives way beneath your boots, revealing an infested network of tunnels. Root guardians swarm out to halt the expedition's advance!",
+                "enemy": "Root Spider",
+                "base_hp_per_player": 35,
+                "atk": 11,
+                "def": 4,
+                "penalty_damage": 35
+            },
+            {
+                "stage_number": 4,
+                "type": "disaster",
+                "title": "STAGE 4 // Rocky Ridge Collapse",
+                "description": "Approaching the mountain slope, a thunderous roar shakes the canopy: a landslide of boulders and trunks tumbles down toward the caravan! Choose a defensive maneuver immediately!",
+                "unanswered_damage": 45,
+                "choices": [
+                    {
+                        "id": "shield_wall",
+                        "label": "Form a defensive wall (Reduced damage with a GUARDIAN)",
+                        "emoji": "🛡️",
+                        "bonus_class": "GUARDIAN",
+                        "damage_with_class": 8,
+                        "damage_without_class": 25,
+                        "result_text": "You lock ranks against the rain of falling debris!"
+                    },
+                    {
+                        "id": "dodge_rocks",
+                        "label": "Take cover beneath overhanging roots",
+                        "emoji": "🪨",
+                        "damage_min": 15,
+                        "damage_max": 30,
+                        "result_text": "You dive into rocky hollows as the landslide tears across the trail!"
+                    }
+                ]
+            },
+            {
+                "stage_number": 5,
+                "type": "assault",
+                "title": "STAGE 5 // Spectral Border Guard",
+                "description": "The canopy thins into cold stone and choking fog. The wraiths of explorers lost in ages past materialize to bar your way!",
+                "enemy": "Moss Wraith",
+                "base_hp_per_player": 45,
+                "atk": 13,
+                "def": 5,
+                "penalty_damage": 40
+            },
+            {
+                "stage_number": 6,
+                "type": "final_boss",
+                "title": "FINAL STAGE // The Threshold Guardian",
+                "description": "At last, the yawning mouth of a deep cavern (`cave`) opens before you, yet an ancient colossus of stone and roots guards the entrance. Defeat it or withstand its final judgment to claim the new zone!",
+                "enemy": "[MINI-BOSS] Arboreal Heart Guardian",
+                "base_hp_per_player": 60,
+                "atk": 16,
+                "def": 8,
+                "penalty_damage": 55
+            }
+        ]
+    }
+}

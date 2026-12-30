@@ -1,0 +1,323 @@
+{
+    "[WOODEN_HELMET]": {
+        "type": "[ARMOR]",
+        "slot": "[HEAD]",
+        "tier": "[TIER-0]",
+        "description": "A splintered wooden helmet providing basic protection for the head.",
+        "stats": {"ATK": 0, "DEF": 1}
+    },
+    "[WOODEN_CHESTPLATE]": {
+        "type": "[ARMOR]",
+        "slot": "[BODY]",
+        "tier": "[TIER-0]",
+        "description": "A rough wooden cuirass offering modest protection for the torso.",
+        "stats": {"ATK": 0, "DEF": 3}
+    },
+    "[WOODEN_GLOVES]": {
+        "type": "[ARMOR]",
+        "slot": "[ARMS]",
+        "tier": "[TIER-0]",
+        "description": "Vambraces and gloves crafted from hardened bark.",
+        "stats": {"ATK": 0, "DEF": 1}
+    },
+    "[WOODEN_LEGGINGS]": {
+        "type": "[ARMOR]",
+        "slot": "[LEGS]",
+        "tier": "[TIER-0]",
+        "description": "Wooden greaves lashed together with plant fibers.",
+        "stats": {"ATK": 0, "DEF": 1}
+    },
+    "[WOODEN_BOOTS]": {
+        "type": "[ARMOR]",
+        "slot": "[FEET]",
+        "tier": "[TIER-0]",
+        "description": "Reinforced wooden footwear suited for rugged terrain.",
+        "stats": {"ATK": 0, "DEF": 0}
+    },
+    "[WOODEN_SWORD]": {
+        "type": "[WEAPON]",
+        "slot": "[MAIN-HAND]",
+        "tier": "[TIER-0]",
+        "description": "An old chipped wooden sword, reliable enough for beginners.",
+        "stats": {"ATK": 5, "DEF": 0}
+    },
+    "[WOODEN_SHIELD]": {
+        "type": "[ARMOR]",
+        "slot": "[OFF-HAND]",
+        "tier": "[TIER-0]",
+        "description": "A sturdy yet rudimentary shield useful for parrying blows.",
+        "stats": {"ATK": 1, "DEF": 2}
+    },
+    "[REINFORCED_WOODEN_HELMET]": {
+        "type": "[ARMOR]",
+        "slot": "[HEAD]",
+        "tier": "[TIER-1]",
+        "description": "A wooden helmet reinforced with fitted stone inserts.",
+        "stats": {"ATK": 0, "DEF": 1}
+    },
+    "[REINFORCED_WOODEN_CHESTPLATE]": {
+        "type": "[ARMOR]",
+        "slot": "[BODY]",
+        "tier": "[TIER-1]",
+        "description": "A wooden cuirass fortified with layered stone plates.",
+        "stats": {"ATK": 0, "DEF": 5}
+    },
+    "[REINFORCED_WOODEN_GLOVES]": {
+        "type": "[ARMOR]",
+        "slot": "[ARMS]",
+        "tier": "[TIER-1]",
+        "description": "Wooden gloves and bracers reinforced with stone.",
+        "stats": {"ATK": 0, "DEF": 1}
+    },
+    "[REINFORCED_WOODEN_LEGGINGS]": {
+        "type": "[ARMOR]",
+        "slot": "[LEGS]",
+        "tier": "[TIER-1]",
+        "description": "Wooden greaves plated with overlapping stone scales.",
+        "stats": {"ATK": 0, "DEF": 2}
+    },
+    "[REINFORCED_WOODEN_BOOTS]": {
+        "type": "[ARMOR]",
+        "slot": "[FEET]",
+        "tier": "[TIER-1]",
+        "description": "Heavy reinforced wooden boots offering solid protection.",
+        "stats": {"ATK": 0, "DEF": 1}
+    },
+    "[STONE_SWORD]": {
+        "type": "[WEAPON]",
+        "slot": "[MAIN-HAND]",
+        "tier": "[TIER-1]",
+        "description": "A sword featuring a sharpened stone blade.",
+        "stats": {"ATK": 8, "DEF": 0}
+    },
+    "[REINFORCED_WOODEN_SHIELD]": {
+        "type": "[ARMOR]",
+        "slot": "[OFF-HAND]",
+        "tier": "[TIER-1]",
+        "description": "A wooden shield heavily rimmed with carved stone.",
+        "stats": {"ATK": 1, "DEF": 4}
+    },
+    "[RAW_WAND]": {
+        "type": "[WEAPON]",
+        "slot": "[MAIN-HAND]",
+        "tier": "[TIER-0]",
+        "description": "A splintered arcane wand emitting faint sparks.",
+        "stats": {"ATK": 8, "DEF": 0}
+    },
+    "[RAW_STAFF]": {
+        "type": "[WEAPON]",
+        "slot": "[MAIN-HAND]",
+        "tier": "[TIER-0]",
+        "description": "A worn wooden staff serving as a basic focus for healers.",
+        "stats": {"ATK": 4, "DEF": 2}
+    },
+    "[WAND]": {
+        "type": "[WEAPON]",
+        "slot": "[MAIN-HAND]",
+        "tier": "[TIER-1]",
+        "description": "An arcane wand stabilized with pure Essence.",
+        "stats": {"ATK": 12, "DEF": 0}
+    },
+    "[STAFF]": {
+        "type": "[WEAPON]",
+        "slot": "[MAIN-HAND]",
+        "tier": "[TIER-1]",
+        "description": "A staff awakened by Essence, well suited to protecting allies.",
+        "stats": {"ATK": 4, "DEF": 4}
+    },
+    "[IRON_SWORD]": {
+        "type": "[WEAPON]",
+        "slot": "[MAIN-HAND]",
+        "tier": "[TIER-1]",
+        "description": "A well-balanced one-handed iron blade.",
+        "stats": {"ATK": 15, "DEF": 1}
+    },
+    "[ANCIENT_ROOT_BLADE]": {
+        "type": "[WEAPON]",
+        "slot": "[MAIN-HAND]",
+        "tier": "[TIER-2]",
+        "description": "A living blade wrapped in petrified roots, unearthed in the depths of the Arboreal Ruins.",
+        "stats": {"ATK": 18, "DEF": 2}
+    },
+    "[ANCIENT_BARK]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-1]",
+        "description": "Millennia-old bark hardened by time, salvaged from the Arboreal Ruins.",
+        "stats": {}
+    },
+    "[ROOT_CORE]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-2]",
+        "description": "The pulsing core of an ancient arboreal guardian.",
+        "stats": {}
+    },
+    "[GREEN_HERB]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-0]",
+        "description": "A medicinal green herb used as a base for healing potions.",
+        "stats": {}
+    },
+    "[RED_HERB]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-0]",
+        "description": "A scarlet herb with invigorating properties.",
+        "stats": {}
+    },
+    "[YELLOW_HERB]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-0]",
+        "description": "A rare golden herb useful for advanced infusions.",
+        "stats": {}
+    },
+    "[HEALTH_POTION]": {
+        "type": "[CONSUMABLE]",
+        "tier": "[TIER-0]",
+        "description": "Instantly restores 50 HP.",
+        "stats": {"EFFECT": "+50 HP"}
+    },
+    "[BREAD]": {
+        "type": "[CONSUMABLE]",
+        "tier": "[TIER-0]",
+        "description": "A simple ration that restores 10 HP.",
+        "stats": {"EFFECT": "+10 HP"}
+    },
+    "[WOOD]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-0]",
+        "description": "A sturdy length of timber harvested from the forest.",
+        "stats": {}
+    },
+    "[LEAF]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-0]",
+        "description": "A resilient leaf useful for herbalism or makeshift wraps.",
+        "stats": {}
+    },
+    "[PEBBLE]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-0]",
+        "description": "A smooth pebble scavenged from the ground.",
+        "stats": {}
+    },
+    "[STONE]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-0]",
+        "description": "Raw stone mined from the depths of the cavern.",
+        "stats": {}
+    },
+    "[RAW_IRON]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-1]",
+        "description": "An unrefined chunk of iron ore suitable for forging.",
+        "stats": {}
+    },
+    "[WOLF_LEATHER]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-0]",
+        "description": "Coarse wolf pelt suitable for basic leatherwork.",
+        "stats": {}
+    },
+    "[WOLF_CLAW]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-1]",
+        "description": "A razor-sharp wolf claw, intact and lethal.",
+        "stats": {}
+    },
+    "[WOLF_EYE]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-2]",
+        "description": "A perfectly preserved wolf eye radiating a faint aura.",
+        "stats": {}
+    },
+    "[BEE_WING]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-0]",
+        "description": "A translucent, membranous wing from a Giant Bee.",
+        "stats": {}
+    },
+    "[BEE_STINGER]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-1]",
+        "description": "A barbed stinger still coated in potent venom.",
+        "stats": {}
+    },
+    "[BEE_EYE]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-2]",
+        "description": "A compound eye harvested from a Giant Bee.",
+        "stats": {}
+    },
+    "[BAT_LEATHER]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-0]",
+        "description": "Thin yet tough hide stripped from a Giant Bat.",
+        "stats": {}
+    },
+    "[BAT_WING]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-1]",
+        "description": "An elastic, durable bat wing membrane.",
+        "stats": {}
+    },
+    "[BAT_EYE]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-2]",
+        "description": "A giant bat eye prized for alchemical work.",
+        "stats": {}
+    },
+    "[ALPHA_WOLF_FANG]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-2]",
+        "description": "A wicked fang torn from the Graymane Alpha Wolf during an Assault.",
+        "stats": {}
+    },
+    "[ROYAL_JELLY]": {
+        "type": "[CONSUMABLE]",
+        "tier": "[TIER-2]",
+        "description": "Pure royal jelly claimed from the Queen of the Swarms. Restores 75 HP.",
+        "stats": {"EFFECT": "+75 HP"}
+    },
+    "[BOAR_HIDE]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-1]",
+        "description": "Thick, calloused hide from an Armored Boar.",
+        "stats": {}
+    },
+    "[BOAR_TUSK]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-1]",
+        "description": "A curved tusk hardened by ancient tree resin.",
+        "stats": {}
+    },
+    "[SPIDER_SILK]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-1]",
+        "description": "Arachnid silk thread with extraordinary tensile strength.",
+        "stats": {}
+    },
+    "[VENOM_GLAND]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-1]",
+        "description": "An intact venom gland extracted from a Weaver Spider.",
+        "stats": {}
+    },
+    "[ANCIENT_BEAR_PELT]": {
+        "type": "[MATERIAL]",
+        "tier": "[TIER-2]",
+        "description": "A monumental pelt interwoven with living roots from an Ancient Root Bear.",
+        "stats": {}
+    },
+    "[ALPHA_FANG_BLADE]": {
+        "type": "[WEAPON]",
+        "slot": "[MAIN-HAND]",
+        "tier": "[TIER-2]",
+        "description": "A ferocious blade forged by inlaying the fang of the Graymane Alpha Wolf.",
+        "stats": {"ATK": 14, "DEF": 1}
+    },
+    "[ESSENCE]": {
+        "type": "[ESSENCES]",
+        "tier": "[TIER-X]",
+        "description": "A crystallized spark of vital energy.",
+        "stats": {}
+    }
+}

@@ -1,0 +1,132 @@
+{
+  "forest": {
+    "wolf_den": {
+      "name": "Wild Wolf Den",
+      "emoji": "🐺",
+      "difficulty": "★★☆☆☆ (Medium)",
+      "recommended_power": 55,
+      "recommended_party": "1–2 Players (Lv 1–2)",
+      "description": "A hollow burrowed beneath the roots of an ancient oak, guarded by a hungry pack and their ferocious Alpha.",
+      "phase_1_guards": [
+        {"mob_name": "Wild Wolf", "count_solo": 2, "count_party": 3}
+      ],
+      "phase_2_boss": {
+        "name": "[ASSAULT-BOSS] Graymane Alpha Wolf",
+        "hp_solo": 95,
+        "hp_party_base": 140,
+        "hp_per_extra_member": 45,
+        "atk": 8,
+        "def": 3,
+        "attack_interval_sec": 15,
+        "minions": [
+          {
+            "mob_name": "Guard Wolf",
+            "count": 2,
+            "hp": 25,
+            "atk": 4,
+            "def": 0,
+            "boss_aura_type": "DEF_SHIELD",
+            "boss_aura_value": 10,
+            "aura_description": "+10 DEF to the Alpha Wolf for each living Guard Wolf"
+          }
+        ]
+      },
+      "rewards": {
+        "total_essence_pool_solo": 20,
+        "total_essence_pool_party": 45,
+        "boss_exp": 12.0,
+        "exclusive_drops": [
+          {"item": "[ALPHA_WOLF_FANG]", "chance": 50, "min_amount": 1, "max_amount": 1},
+          {"item": "[WOLF_EYE]", "chance": 35, "min_amount": 1, "max_amount": 2},
+          {"item": "[WOLF_CLAW]", "chance": 80, "min_amount": 1, "max_amount": 2}
+        ]
+      }
+    },
+    "colossal_beehive": {
+      "name": "Colossal Beehive",
+      "emoji": "🐝",
+      "difficulty": "★★★☆☆ (Challenging)",
+      "recommended_power": 85,
+      "recommended_party": "2–3 Players (or 1 well-geared Lv 2+ Player)",
+      "description": "A gigantic amber comb suspended high in the canopy. The deafening buzz heralds the Queen's fury.",
+      "phase_1_guards": [
+        {"mob_name": "Giant Bee", "count_solo": 2, "count_party": 3}
+      ],
+      "phase_2_boss": {
+        "name": "[ASSAULT-BOSS] Queen of the Swarms",
+        "hp_solo": 120,
+        "hp_party_base": 180,
+        "hp_per_extra_member": 55,
+        "atk": 11,
+        "def": 4,
+        "attack_interval_sec": 15,
+        "minions": [
+          {
+            "mob_name": "Nurse Bee",
+            "count": 2,
+            "hp": 18,
+            "atk": 5,
+            "def": 0,
+            "boss_aura_type": "REGEN",
+            "boss_aura_value": 4,
+            "aura_description": "Regenerates +4 HP to the Boss each cycle while Nurse Bees are alive"
+          }
+        ]
+      },
+      "rewards": {
+        "total_essence_pool_solo": 30,
+        "total_essence_pool_party": 65,
+        "boss_exp": 18.0,
+        "exclusive_drops": [
+          {"item": "[ROYAL_JELLY]", "chance": 50, "min_amount": 1, "max_amount": 1},
+          {"item": "[BEE_EYE]", "chance": 40, "min_amount": 1, "max_amount": 2},
+          {"item": "[BEE_STINGER]", "chance": 85, "min_amount": 1, "max_amount": 2}
+        ]
+      }
+    }
+  },
+  "cave": {
+    "crimson_bat_roost": {
+      "name": "Abyssal Vampire Roost",
+      "emoji": "🦇",
+      "difficulty": "★★★★☆ (Dangerous)",
+      "recommended_power": 115,
+      "recommended_party": "2–4 Players (Lv 2–3)",
+      "description": "A subterranean vault crusted with crimson crystals where the patriarch of nocturnal flocks nests.",
+      "phase_1_guards": [
+        {"mob_name": "Giant Bat", "count_solo": 2, "count_party": 3}
+      ],
+      "phase_2_boss": {
+        "name": "[ASSAULT-BOSS] Nosferatu of the Depths",
+        "hp_solo": 165,
+        "hp_party_base": 240,
+        "hp_per_extra_member": 65,
+        "atk": 14,
+        "def": 6,
+        "attack_interval_sec": 15,
+        "minions": [
+          {
+            "mob_name": "Bloodthirsty Bat",
+            "count": 2,
+            "hp": 35,
+            "atk": 7,
+            "def": 2,
+            "boss_aura_type": "DEF_SHIELD",
+            "boss_aura_value": 12,
+            "aura_description": "+12 DEF to the Nosferatu for each living Bloodthirsty Bat"
+          }
+        ]
+      },
+      "rewards": {
+        "total_essence_pool_solo": 45,
+        "total_essence_pool_party": 95,
+        "boss_exp": 26.0,
+        "exclusive_drops": [
+          {"item": "[BAT_EYE]", "chance": 65, "min_amount": 1, "max_amount": 2},
+          {"item": "[BAT_WING]", "chance": 90, "min_amount": 1, "max_amount": 3},
+          {"item": "[RAW_IRON]", "chance": 75, "min_amount": 1, "max_amount": 2}
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+    "Wolf Cull": {
+        "description": "Wild wolves are growing far too aggressive in the forest. Eliminate 10 of them.",
+        "reward_exp": 10,
+        "reward_essence": 50,
+        "req_type": "kill",
+        "req_target": "Wild Wolf",
+        "req_amount": 10
+    },
+    "Stone Supply": {
+        "description": "Our construction sites urgently need raw building stone. Mine 10 stone from the cavern.",
+        "reward_exp": 10,
+        "reward_essence": 100,
+        "req_type": "gather",
+        "req_target": "[STONE]",
+        "req_amount": 10
+    }
+}

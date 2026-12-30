@@ -1,0 +1,40 @@
+{
+    "wild_cluster_events": {
+        "forest": [
+            {
+                "event_id": "wolf_pack",
+                "title": "Wild Wolf Pack",
+                "thread_name": "🐺-[EVENT]-wild-wolf-pack",
+                "emoji": "🐺",
+                "mob_name": "Wild Wolf",
+                "description": "A ravenous pack of Wild Wolves has encircled a forest clearing! They attack anyone who enters the perimeter on sight!"
+            },
+            {
+                "event_id": "bee_swarm",
+                "title": "Giant Bee Swarm",
+                "thread_name": "🐝-[EVENT]-giant-bee-swarm",
+                "emoji": "🐝",
+                "mob_name": "Giant Bee",
+                "description": "A furious swarm of Giant Bees pours relentlessly through the trees, stinging anyone who draws near!"
+            },
+            {
+                "event_id": "boar_stampede",
+                "title": "Armored Boar Stampede",
+                "thread_name": "🐗-[EVENT]-armored-boar-stampede",
+                "emoji": "🐗",
+                "mob_name": "Armored Boar",
+                "description": "An unstoppable stampede of Armored Boars is tearing through the undergrowth!"
+            }
+        ],
+        "cave": [
+            {
+                "event_id": "bat_colony",
+                "title": "Giant Bat Colony",
+                "thread_name": "🦇-[EVENT]-giant-bat-colony",
+                "emoji": "🦇",
+                "mob_name": "Giant Bat",
+                "description": "A relentless colony of Giant Bats drops from the cavern ceiling!"
+            }
+        ]
+    }
+}
